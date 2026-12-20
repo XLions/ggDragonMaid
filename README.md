@@ -1,4 +1,4 @@
-# ggDragonMaid
+# ggDragonMaid [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
  
 ggDragonMaid 是一个 R 语言扩展包，提供动画《小林家的龙女仆》中 12 位主要角色的经典配色方案，以及多语言（中文、日文、罗马音）的角色基本信息表。你可以将这些配色用于 ggplot2 图表，或为任何可视化作品增添一抹龙女仆色彩。  
   
